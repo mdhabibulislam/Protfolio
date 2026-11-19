@@ -13,12 +13,20 @@ const DATA = {
 
   work: [
     {
-      role: "Business Analyst Intern",
-      org: "Anwar Group of Industries",
+      role: "Junior Business Analyst",
+      org: "Growth Analytics, Anwar Cement Sheet Limited · Anwar Group of Industries",
       location: "Dhaka, Bangladesh",
-      date: "2026 — Present",
-      desc: "Applying quantitative research methods professionally — collecting, cleaning, and analyzing operational data to generate structured insights, KPI dashboards, and management reports.",
-      tools: ["Power BI", "Excel", "SQL"]
+      date: "Oct 2026 — Present",
+      desc: "Tracking demand generation targets against achievement across 27 sales areas, running review meetings with Area Sales Managers, and reporting gaps and recommended actions to management. Built the Carpenter Reward Portal and the Carpenter Loyalty Program portal from direct business requirements, and train and support their users.",
+      tools: ["Requirements Gathering", "KPI Tracking", "Power BI", "Excel", "SQL"]
+    },
+    {
+      role: "Business Analyst Intern",
+      org: "Anwar Cement Sheet Limited · Anwar Group of Industries",
+      location: "Dhaka, Bangladesh",
+      date: "Jun 2026 — Sep 2026",
+      desc: "Prepared monthly sales target versus achievement gap analyses, checked regional carpenter incentive lists before payment, built a Power BI dashboard, and drafted standard operating procedures for BMD Sales App issue resolution and report refresh.",
+      tools: ["Gap Analysis", "Power BI", "Excel"]
     },
     {
       role: "Primary Researcher — Household Food Insecurity",
@@ -115,9 +123,9 @@ const DATA = {
       when: "Graduated 2026",
       degree: "BBA — Business Analytics",
       org: "United International University, Dhaka, Bangladesh",
-      detail: "Major GPA: 3.67 / 4.00",
-      score: "3.08",
-      scoreLabel: "CGPA / 4.00"
+      detail: "CGPA: 3.08 / 4.00",
+      score: "3.67",
+      scoreLabel: "Major GPA / 4.00"
     },
     {
       when: "2020",
@@ -142,7 +150,7 @@ const DATA = {
     "Business Intelligence": ["Power BI", "KPI Dashboards", "Management Reporting"],
     "Data & Programming": ["Python (Pandas, Matplotlib)", "SQL", "R (basic)", "Advanced Excel"],
     "Research Methods": ["Survey Design", "Literature Review", "Primary & Secondary Data Collection"],
-    "Visualization": ["Power BI", "Matplotlib", "Excel Charts"],
+    "Visualization": ["Matplotlib", "Excel Charts"],
     "Productivity": ["Microsoft Office 365", "Google Workspace", "LaTeX (basic)", "Notion"]
   },
 
@@ -190,6 +198,7 @@ function renderProjects() {
         <div class="project-client">${p.client}</div>
         <h3>${p.title}</h3>
         <p>${p.summary}</p>
+        <span class="project-more">Read the case study →</span>
       </div>
     </article>
   `).join("");
@@ -244,7 +253,7 @@ function renderEducation() {
 function renderSkills() {
   const el = document.getElementById("skillsGrid");
   el.innerHTML = Object.entries(DATA.skills).map(([category, tags]) => `
-    <div class="skill-card reveal">
+    <div class="skill-row reveal">
       <span class="label">${category}</span>
       <div class="tag-row">${tags.map(t => `<span>${t}</span>`).join("")}</div>
     </div>
@@ -408,13 +417,13 @@ function initCertLightbox() {
 function initCursorDot() {
   if (!window.matchMedia("(pointer: fine)").matches) return;
   const dot = document.getElementById("cursorDot");
-  dot.classList.add("is-active");
   let raf = null;
   document.addEventListener("mousemove", e => {
     if (raf) return;
     raf = requestAnimationFrame(() => {
       dot.style.left = e.clientX + "px";
       dot.style.top = e.clientY + "px";
+      dot.classList.add("is-active");
       raf = null;
     });
   });

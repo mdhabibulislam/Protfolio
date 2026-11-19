@@ -10,16 +10,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MD Habibul Islam — Business Analyst · Analytics · Research</title>
-<meta name="description" content="Portfolio of MD Habibul Islam, a Business Analytics graduate and Business Analyst based in Dhaka, Bangladesh, working across business intelligence, data analysis, and applied econometric research.">
+<meta name="description" content="Portfolio of MD Habibul Islam, a Business Analytics graduate and Junior Business Analyst based in Dhaka, Bangladesh, working across business intelligence, data analysis, and applied econometric research.">
 <meta name="keywords" content="Business Analyst, Business Analytics, Business Intelligence, Power BI, Data Analysis, Econometrics, Research, Dhaka, Bangladesh">
 <meta name="author" content="MD Habibul Islam">
-<link rel="canonical" href="https://REPLACE-WITH-YOUR-USERNAME.github.io/REPLACE-WITH-REPO-NAME/">
+<link rel="canonical" href="https://mdhabibulislam0.vercel.app/">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="MD Habibul Islam — Business Analyst · Analytics · Research">
 <meta property="og:description" content="Business Analytics graduate and Business Analyst working across business intelligence, data analysis, and applied econometric research in Bangladesh.">
 <meta property="og:image" content="assets/images/headshot-gray.jpg">
-<meta property="og:url" content="https://REPLACE-WITH-YOUR-USERNAME.github.io/REPLACE-WITH-REPO-NAME/">
+<meta property="og:url" content="https://mdhabibulislam0.vercel.app/">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MD Habibul Islam — Business Analyst · Analytics · Research">
@@ -42,11 +42,13 @@
 <!-- ================= NAVBAR ================= -->
 <header class="navbar" id="navbar">
   <div class="nav-inner">
+    <a href="#home" class="nav-brand">Habibul Islam</a>
     <div class="nav-links-wrap">
       <nav>
         <ul class="nav-links">
-          <li><a href="#work" data-nav>Work</a></li>
-          <li><a href="#vibe" data-nav>Vibe Coding</a></li>
+          <li><a href="#work" data-nav>Experience</a></li>
+          <li><a href="#projects" data-nav>Projects</a></li>
+          <li><a href="#vibe" data-nav>Vibe coding</a></li>
           <li><a href="#research" data-nav>Research</a></li>
           <li><a href="#about" data-nav>About</a></li>
         </ul>
@@ -63,10 +65,12 @@
 
 <!-- Mobile full-screen menu -->
 <nav class="mobile-menu" id="mobileMenu">
-  <a href="#work" data-nav>Work</a>
-  <a href="#vibe" data-nav>Vibe Coding</a>
+  <a href="#work" data-nav>Experience</a>
+  <a href="#projects" data-nav>Projects</a>
+  <a href="#vibe" data-nav>Vibe coding</a>
   <a href="#research" data-nav>Research</a>
   <a href="#about" data-nav>About</a>
+  <a href="#skills" data-nav>Skills</a>
   <a href="#education" data-nav>Education</a>
   <a href="#certifications" data-nav>Certifications</a>
   <a href="#contact" data-nav>Contact</a>
@@ -78,37 +82,29 @@
   <!-- ================= HERO ================= -->
   <section class="hero" id="home">
     <div class="hero-label-row reveal">
-      <span class="label">BUSINESS ANALYST · ANALYTICS · RESEARCH</span>
+      <span class="label">Business analyst · Analytics · Research</span>
     </div>
     <div class="hero-stack reveal">
-      <h1 class="hero-name-top">HABIBUL</h1>
+      <h1 class="hero-name-top" aria-label="Habibul Islam">HABIBUL</h1>
       <div class="hero-portrait-wrap">
         <img src="assets/images/hero-portrait.png" alt="MD Habibul Islam" width="1100" height="1100">
       </div>
-      <h1 class="hero-name-bottom">ISLAM</h1>
+      <div class="hero-name-bottom" aria-hidden="true">ISLAM</div>
     </div>
     <p class="hero-statement reveal">I turn <strong>messy operational data</strong> into decisions people can act on — and apply the same rigor to <strong>published research</strong> on household food security in Bangladesh.</p>
     <div class="hero-actions reveal">
-      <a href="#work" class="btn btn-primary">View My Work</a>
+      <a href="#projects" class="btn btn-primary">View my work</a>
       <a href="documents/CV.pdf" class="btn cv-download" download="MD-Habibul-Islam-CV.pdf">Download CV</a>
     </div>
   </section>
 
-  <!-- ================= MARQUEE ================= -->
-  <section class="marquee-section" aria-label="Affiliated organizations">
-    <div class="marquee-track" aria-hidden="true">
-      <span>United International University</span>
-      <span>Anwar Group of Industries</span>
-      <span>Conscientia Beam</span>
-      <span>PMI</span>
-      <span>Simplilearn</span>
-      <span>Interactive Cares</span>
-      <span>United International University</span>
-      <span>Anwar Group of Industries</span>
-      <span>Conscientia Beam</span>
-      <span>PMI</span>
-      <span>Simplilearn</span>
-      <span>Interactive Cares</span>
+  <!-- ================= AFFILIATIONS ================= -->
+  <section class="affiliations" aria-label="Affiliations">
+    <div class="container affiliations-grid">
+      <div><span class="label">Works at</span><p>Anwar Group of Industries</p></div>
+      <div><span class="label">Studied at</span><p>United International University</p></div>
+      <div><span class="label">Published with</span><p>Conscientia Beam</p></div>
+      <div><span class="label">Certified by</span><p>PMI, Simplilearn, Interactive Cares</p></div>
     </div>
   </section>
 
@@ -175,6 +171,12 @@
       </a>
 
       <div class="vibe-grid">
+        <a class="vibe-card reveal" href="https://carpenter-reward.vercel.app/" target="_blank" rel="noopener">
+          <span class="label">Web app &middot; Anwar Cement Sheet</span>
+          <h3>Carpenter Reward Portal</h3>
+          <p>A reward status portal where employees see their KPI performance, carpenter program rewards and loyalty rewards in one place.</p>
+          <span class="vibe-cta">Open live site <span aria-hidden="true">&rarr;</span></span>
+        </a>
         <a class="vibe-card reveal" href="https://acslperformance.vercel.app/" target="_blank" rel="noopener">
           <span class="label">Web app &middot; Anwar Cement Sheet</span>
           <h3>Carpenter Loyalty Program</h3>
@@ -215,9 +217,9 @@
         </div>
       </div>
       <div class="reveal">
-        <span class="label" style="display:block; margin-bottom:1.25rem;">About</span>
-        <h2 style="font-size:clamp(1.9rem,4vw,2.9rem); margin-bottom:1.75rem; max-width:14ch;">Grounding decisions in data — and research questions in the same rigor.</h2>
-        <p><strong>MD Habibul Islam</strong> is a Business Analytics graduate (BBA, United International University, Dhaka, 2026) currently working as a Business Analyst Intern at Anwar Group of Industries, applying quantitative research methods to operational data — cleaning, analyzing, and turning it into KPI dashboards and management reports built in Power BI, Excel, and SQL.</p>
+        <span class="label about-label">About</span>
+        <h2 class="about-title">Grounding decisions in data — and research questions in the same rigor.</h2>
+        <p><strong>MD Habibul Islam</strong> is a Business Analytics graduate (BBA, United International University, Dhaka, 2026) currently working as a Junior Business Analyst at Anwar Cement Sheet Limited, Anwar Group of Industries — gathering requirements from stakeholders, tracking KPIs across 27 sales areas, and turning operational data into dashboards, management reports and live web portals built with Power BI, Excel, and SQL.</p>
         <p>Alongside his analyst work, he is an independent researcher in development economics. His study on household food insecurity in Bangladesh — regression-based econometric models applied to 500+ household observations — was published in the <em>International Journal of Public Policy and Administration Research</em>. Two further manuscripts, on AI's employment impact and ESG challenges in the textile sector, are in preparation.</p>
         <p>His research interests center on development economics, household food security, and applied econometrics — with a growing focus on causal inference, panel data econometrics, and impact evaluation for evidence-based policy research.</p>
         <a href="documents/CV.pdf" class="bio-link cv-download" download="MD-Habibul-Islam-CV.pdf">Download full CV →</a>
@@ -321,9 +323,9 @@
     <div class="container booking-grid">
       <div class="reveal">
         <span class="label">Let's talk</span>
-        <h2 style="margin:1rem 0 1.5rem;">Tell me about the <em style="color:inherit; opacity:0.85;">role</em>.</h2>
+        <h2 style="margin:1rem 0 1.5rem;">Tell me about the role</h2>
         <p>Open to Business Analyst and Data/BI opportunities, graduate school and research assistant positions, and research collaboration in development economics. Email directly — I answer my own inbox.</p>
-        <a href="mailto:mdhabibulislam.official@gmail.com" class="btn btn-on-coral" target="_blank">mdhabibulislam.official@gmail.com</a>
+        <a href="mailto:mdhabibulislam.official@gmail.com" class="btn btn-on-coral">mdhabibulislam.official@gmail.com</a>
       </div>
       <div class="reveal">
         <div class="booking-list" id="bookingList"></div>
@@ -338,7 +340,7 @@
   <div class="container footer-row">
     <div class="footer-left">
       <img src="assets/images/avatar-graphic.jpg" alt="MD Habibul Islam">
-      <span class="footer-name">MD HABIBUL ISLAM</span>
+      <span class="footer-name">MD Habibul Islam</span>
     </div>
     <div class="footer-links" id="footerSocial"></div>
     <span class="footer-copy">© <span id="year"></span> All rights reserved.</span>
