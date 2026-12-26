@@ -1019,7 +1019,7 @@ h2 em { font-style: normal; }
 .vibe-pillars .v-n { font-size: 13px; font-weight: 500; color: var(--primary); }
 .vibe-pillars strong { font-family: var(--font-display); font-size: 1.25rem; }
 .vibe-pillars li span:last-child { color: var(--muted-foreground); font-size: 0.85rem; }
-.vibe-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.25rem; }
+.vibe-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 1.25rem; }
 .vibe-card {
   display: flex; flex-direction: column; gap: 0.7rem;
   padding: 1.75rem;
