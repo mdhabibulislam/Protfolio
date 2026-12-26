@@ -13,18 +13,21 @@
 <meta name="description" content="Portfolio of MD Habibul Islam, a Business Analytics graduate and Junior Business Analyst based in Dhaka, Bangladesh, working across business intelligence, data analysis, and applied econometric research.">
 <meta name="keywords" content="Business Analyst, Business Analytics, Business Intelligence, Power BI, Data Analysis, Econometrics, Research, Dhaka, Bangladesh">
 <meta name="author" content="MD Habibul Islam">
-<link rel="canonical" href="https://mdhabibulislam0.vercel.app/">
+<link rel="canonical" href="https://mdhabibulislam.vercel.app/">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="MD Habibul Islam — Business Analyst · Analytics · Research">
 <meta property="og:description" content="Business Analytics graduate and Business Analyst working across business intelligence, data analysis, and applied econometric research in Bangladesh.">
-<meta property="og:image" content="assets/images/headshot-gray.jpg">
-<meta property="og:url" content="https://mdhabibulislam0.vercel.app/">
+<meta property="og:image" content="https://mdhabibulislam.vercel.app/assets/images/headshot-gray.jpg">
+<meta property="og:image:width" content="700">
+<meta property="og:image:height" content="700">
+<meta property="og:site_name" content="MD Habibul Islam">
+<meta property="og:url" content="https://mdhabibulislam.vercel.app/">
 
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="MD Habibul Islam — Business Analyst · Analytics · Research">
 <meta name="twitter:description" content="Business Analytics graduate and Business Analyst working across business intelligence, data analysis, and applied econometric research in Bangladesh.">
-<meta name="twitter:image" content="assets/images/headshot-gray.jpg">
+<meta name="twitter:image" content="https://mdhabibulislam.vercel.app/assets/images/headshot-gray.jpg">
 
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 
@@ -36,7 +39,7 @@
 </head>
 <body>
 
-<a href="#main" class="visually-hidden">Skip to content</a>
+<a href="#main" class="skip-link">Skip to content</a>
 <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 
 <!-- ================= NAVBAR ================= -->
@@ -87,7 +90,10 @@
     <div class="hero-stack reveal">
       <h1 class="hero-name-top" aria-label="Habibul Islam">HABIBUL</h1>
       <div class="hero-portrait-wrap">
-        <img src="assets/images/hero-portrait.png" alt="MD Habibul Islam" width="1100" height="1100">
+        <picture>
+          <source srcset="assets/images/hero-portrait.webp" type="image/webp">
+          <img src="assets/images/hero-portrait.png" alt="MD Habibul Islam" width="940" height="940" fetchpriority="high">
+        </picture>
       </div>
       <div class="hero-name-bottom" aria-hidden="true">ISLAM</div>
     </div>
@@ -183,7 +189,7 @@
           <p>A loyalty program portal for carpenters. Each carpenter signs in with a personal login code that opens only their own area report.</p>
           <span class="vibe-cta">Open live site <span aria-hidden="true">&rarr;</span></span>
         </a>
-        <a class="vibe-card reveal" href="https://mdhabibulislam0.vercel.app/" target="_blank" rel="noopener">
+        <a class="vibe-card reveal" href="https://mdhabibulislam.vercel.app/" target="_blank" rel="noopener">
           <span class="label">Website &middot; Personal</span>
           <h3>This Portfolio</h3>
           <p>The site you are on: a static portfolio built with plain HTML, CSS and JavaScript, covering my analytics work, research and certifications.</p>
@@ -209,10 +215,10 @@
     <div class="container bio-grid">
       <div class="reveal">
         <div class="bio-photo">
-          <img src="assets/images/bio-portrait.jpg" alt="MD Habibul Islam, portrait" width="900" height="900">
+          <img src="assets/images/bio-portrait.jpg" alt="MD Habibul Islam, portrait" width="900" height="900" loading="lazy">
         </div>
         <div class="bio-aside">
-          <img src="assets/images/avatar-graphic.jpg" alt="MD Habibul Islam">
+          <img src="assets/images/avatar-graphic.jpg" alt="" width="64" height="64" loading="lazy">
           <p>Based in Dhaka, Bangladesh. Open to Business Analyst, Data/BI, and graduate research opportunities.</p>
         </div>
       </div>
@@ -287,7 +293,7 @@
       <button class="modal-close" id="certLightboxClose" aria-label="Close certificate image">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
       </button>
-      <img id="certLightboxImg" src="" alt="" class="lightbox-img">
+      <img id="certLightboxImg" alt="" class="lightbox-img">
       <div class="lightbox-caption">
         <h3 id="certLightboxTitle"></h3>
         <p id="certLightboxMeta"></p>
@@ -339,7 +345,7 @@
 <footer class="site-footer">
   <div class="container footer-row">
     <div class="footer-left">
-      <img src="assets/images/avatar-graphic.jpg" alt="MD Habibul Islam">
+      <img src="assets/images/avatar-graphic.jpg" alt="" width="64" height="64" loading="lazy">
       <span class="footer-name">MD Habibul Islam</span>
     </div>
     <div class="footer-links" id="footerSocial"></div>
@@ -351,7 +357,10 @@
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
-<script src="assets/cv-data.js"></script>
 <script src="script.js"></script>
+
+<!-- Vercel Web Analytics: counts visitors once Analytics is enabled for the project in Vercel -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

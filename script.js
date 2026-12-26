@@ -8,7 +8,7 @@ const DATA = {
   socialLinks: {
     linkedin: "https://www.linkedin.com/in/md-habibul-islam-350731287/",
     facebook: "https://www.facebook.com/share/1DbAa62d7p/?mibextid=wwXIfr",
-    instagram: "https://www.instagram.com/peeeranto?stkn=ZjE5c2NiM29xbXJz&utm_source=qr"
+    instagram: "https://www.instagram.com/peeeranto"
   },
 
   work: [
@@ -286,7 +286,7 @@ function renderBooking() {
   el.innerHTML = `
     <div class="booking-row">
       <span class="b-label">Email</span>
-      <a class="b-value" href="mailto:mdhabibulislam.official@gmail.com" target="_blank">mdhabibulislam.official@gmail.com</a>
+      <a class="b-value" href="mailto:mdhabibulislam.official@gmail.com">mdhabibulislam.official@gmail.com</a>
     </div>
     <div class="booking-row">
       <span class="b-label">Phone</span>
@@ -321,8 +321,11 @@ function renderSocialLinks() {
    ========================================================================== */
 
 let currentProject = 0;
+let lastFocused = null; // element to return focus to when a dialog closes
 
 function openProjectModal(index) {
+  const overlayEl = document.getElementById("projectModal");
+  if (!overlayEl.classList.contains("is-open")) lastFocused = document.activeElement;
   currentProject = index;
   const p = DATA.projects[index];
   const m = p.modal;
@@ -360,8 +363,11 @@ function openProjectModal(index) {
 }
 
 function closeProjectModal() {
-  document.getElementById("projectModal").classList.remove("is-open");
+  const overlay = document.getElementById("projectModal");
+  if (!overlay.classList.contains("is-open")) return;
+  overlay.classList.remove("is-open");
   document.body.style.overflow = "";
+  if (lastFocused && lastFocused.focus) lastFocused.focus();
 }
 
 function initModal() {
@@ -381,6 +387,8 @@ function initModal() {
 let currentCert = 0;
 
 function openCertLightbox(index) {
+  const overlayEl = document.getElementById("certLightbox");
+  if (!overlayEl.classList.contains("is-open")) lastFocused = document.activeElement;
   currentCert = index;
   const c = DATA.certifications[index];
   document.getElementById("certLightboxImg").src = c.image;
@@ -395,8 +403,11 @@ function openCertLightbox(index) {
 }
 
 function closeCertLightbox() {
-  document.getElementById("certLightbox").classList.remove("is-open");
+  const overlay = document.getElementById("certLightbox");
+  if (!overlay.classList.contains("is-open")) return;
+  overlay.classList.remove("is-open");
   document.body.style.overflow = "";
+  if (lastFocused && lastFocused.focus) lastFocused.focus();
 }
 
 function initCertLightbox() {
@@ -570,6 +581,7 @@ function initCVDownload() {
       e.preventDefault();
       try {
         const downloads = await window.claude.use("downloads");
+        if (typeof window.__CV_PDF_BASE64__ !== "string") await loadCVData();
         if (!downloads || typeof window.__CV_PDF_BASE64__ !== "string") {
           window.open(link.getAttribute("href"), "_blank");
           return;
@@ -590,6 +602,17 @@ function initCVDownload() {
   });
 }
 
+
+/* The embedded copy of the CV is ~280 KB, so it is fetched only when the
+   Claude preview actually needs it, never on the live site. */
+function loadCVData() {
+  return new Promise((resolve) => {
+    const s = document.createElement("script");
+    s.src = "assets/cv-data.js";
+    s.onload = s.onerror = () => resolve();
+    document.head.appendChild(s);
+  });
+}
 
 /* Auto-fit the hero name so it never clips or wraps, whatever font loads */
 function fitHeroNames() {
